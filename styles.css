@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 600px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px 8px 0 0; /* скругление только сверху */
+  border-bottom: 4px solid #009879; /* зелёная полоска */
+}
+
+thead {
+  background-color: #009879;
+  color: white;
+}
+
+th, td {
+  padding: 12px 20px;
+  text-align: left;
+}
+
+thead tr:first-child th:first-child {
+  border-top-left-radius: 8px; /* скругление слева */
+}
+
+thead tr:first-child th:last-child {
+  border-top-right-radius: 8px; /* скругление справа */
+}
+
+
+th {
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #009879;
+}
+
+tr:hover {
+  background-color: #cff1d3; /* highlight row on hover */
+}
+
